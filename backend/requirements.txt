@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy>=2
+psycopg[binary]>=3
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
